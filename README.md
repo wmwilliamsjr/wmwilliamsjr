@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Wendell 👋
+Pharmacy technician (10+ years, oncology) building toward data science, focused on healthcare, supply chain and finance.
+B.S. Data Analytics, SNHU (in progress) · Google Data Analytics & Advanced Data Analytics · Microsoft Excel Associate
 
-<!--
-**wmwilliamsjr/wmwilliamsjr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Featured projects
+| Project | Question → answer | Tools |
+|---|---|---|
+| [Email A/B Test + Uplift ML](https://github.com/wmwilliamsjr/email-ab-test-uplift) | Who should get the email? Benchmarking ML against a simple rule showed one email for everyone earns ~2x the alternative | Python, scikit-learn, XGBoost, pytest |
+| [Pharmacy Inventory Optimization](https://github.com/wmwilliamsjr/pharmacy-inventory-optimization) | Do statistical reorder points beat a 2-week par habit? Shortages fell 94% | Python, simulation, pytest |
+| [Medicare Part D Analysis](https://github.com/wmwilliamsjr/medicare-part-d-analysis) | Where does Florida's drug spend go? Brand drugs: 22% of claims, 91% of cost | SQL, Python, Databricks |
+| [Retail Sales in BigQuery](https://github.com/wmwilliamsjr/retail-sales-bigquery) | Which customers and categories drive profit? RFM segmentation on $866K of sales | BigQuery SQL, Python |
+| [Sales Dashboard](https://github.com/wmwilliamsjr/sales-dashboard-powerbi) | Are reps on quota? Star schema and ~20 DAX measures | Power BI, DAX |
 
-Here are some ideas to get you started:
+**Skills:** Python · pandas · SQL · scikit-learn · XGBoost · Excel · Power BI · BigQuery · Git · pytest
+**Now building:** a patient no-show prediction model with cost analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/wendell-williams-jr-a530573a7/)
