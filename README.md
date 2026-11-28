@@ -1,5 +1,7 @@
 # Hi, I'm Wendell 👋
-Pharmacy technician (10+ years, oncology) building toward data science, focused on healthcare, supply chain and finance.
+
+Certified Pharmacy Technician with 10+ years in oncology, 340B hospital and FQHC pharmacy, building toward data science in healthcare, supply chain and finance.
+
 B.S. Data Analytics, SNHU (in progress) · Google Data Analytics & Advanced Data Analytics · Microsoft Excel Associate
 
 ### Featured projects
@@ -12,6 +14,7 @@ B.S. Data Analytics, SNHU (in progress) · Google Data Analytics & Advanced Data
 | [Sales Dashboard](https://github.com/wmwilliamsjr/sales-dashboard-powerbi) | Are reps on quota? Star schema and ~20 DAX measures | Power BI, DAX |
 
 **Skills:** Python · pandas · SQL · scikit-learn · XGBoost · Excel · Power BI · BigQuery · Git · pytest
+
 **Now building:** a patient no-show prediction model with cost analysis
 
 [LinkedIn](https://www.linkedin.com/in/wendell-williams-jr-a530573a7/)
