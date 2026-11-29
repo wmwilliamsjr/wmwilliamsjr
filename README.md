@@ -15,6 +15,6 @@ B.S. Data Analytics, SNHU (in progress) · Google Data Analytics & Advanced Data
 
 **Skills:** Python · pandas · SQL · scikit-learn · XGBoost · Excel · Power BI · BigQuery · Git · pytest
 
-**Now building:** a patient no-show prediction model with cost analysis
+**Now building:** a Florida health survey analysis (CDC BRFSS): who skips care because of cost
 
 [LinkedIn](https://www.linkedin.com/in/wendell-williams-jr-a530573a7/)
